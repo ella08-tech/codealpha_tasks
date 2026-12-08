@@ -45,7 +45,7 @@ Power BI, DAX, Excel
 
 ## Files
 
-- `HR_Analytics_Dashboard.pbix`: the Power BI report (rename to match your file)
+- `HR_Analytics_Dashboar.pbix`: 
 - `CodeAlpha_HR_Dataset.xlsx`: the dataset
 - `screenshots/`: images of each dashboard page
 
